@@ -24,6 +24,50 @@ Copyright 2016 The M+ Project Authors.
 Copyright 2021 The M+ FONTS Project Authors (https://github.com/coz-m/MPLUS_FONTS),
 with Reserved Font Name 'M PLUS 1'.
 
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/lao)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/khmer)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/myanmar)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/devanagari)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/bengali)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/gujarati)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/gurmukhi)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/tamil)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/telugu)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/kannada)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/malayalam)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/sinhala)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/oriya)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/georgian)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/armenian)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/ethiopic)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic)
+
+Han Dotum includes glyph outlines and metrics from Han Dotum Global.
+
+Han Dotum includes modified outlines from Noto Sans CJK SC 2.004 (notofonts/noto-cjk), licensed under the SIL Open Font License 1.1.
+
 Han Dotum combines Hakgyoansim Bareondotum with published static faces from Gothic A1, Host Grotesk, and Pretendard JP.
 Host Grotesk is based on Poppins. The Pretendard project credits Inter,
 Source Han Sans, and M PLUS 1p as upstream typefaces.
