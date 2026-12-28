@@ -1,9 +1,8 @@
 <div align="center">
 <img src="./public/image.png" alt="한돋움" width="100%">
 <h1>한돋움</h1>
+<p><a href='https://github.com/han-font/han-dotum/releases'><strong>GitHub Releases</strong></a></p>
 </div>
-
-[GitHub Releases](https://github.com/han-font/han-dotum/releases)
 
 | 글꼴 | 설치용 | 웹용 | 라이선스 |
 | --- | --- | --- | --- |
